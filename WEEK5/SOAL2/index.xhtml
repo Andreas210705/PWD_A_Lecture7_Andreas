@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="id" lang="id">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <link rel="stylesheet" href="../CSS/style.css" type="text/css" />
+        <title>Reservation Hotel Room</title>
+    </head>
+    <body>
+        <h3>Reservation Hotel Room</h3>
+        <div>
+            <form action="#" method="post" enctype="multipart/form-data">
+                <div>
+                    <fieldset class="Personal_Date">
+                        <legend>Personal Date</legend>
+                        <label for="nama">1.Nama: </label> <br />
+                        <input type="text" id="nama" name="nama" size="30" /> <br /> <br />
+                        
+                        <label for="gender">2.Gender: </label> <br />
+                        <input type="text" id="gender" name="gender" size="30" /> <br /> <br />
+                        
+                        <label for="email">3.Email Address: </label> <br />
+                        <input type="text" id="email" name="email" size="30" /> <br /> <br />
+                        
+                        <label for="Tnomor">4.Telp Number: </label> <br />
+                        <input type="text" id="Tnomor" name="Tnomor" size="30" /> <br /> <br />
+                    </fieldset>
+                </div>
+                
+                <div>
+                    <fieldset>
+                        <legend>Reservation Room form</legend>
+                        <label for="Rname">1.Reservation Name: </label> <br />
+                        <input type="text" id="Rname" name="Rname" size="30" /> <br /> <br />
+                        
+                        <label for="Bdate">2.Booking Date: </label> <br />
+                        <input type="text" id="Bdate" name="Bdate" size="30" /> <br /> <br />
+                        
+                        <label for="Rtype">3.Room Type: </label> <br />
+                        <select name="Rtype" id="Rtype">
+                            <option >Standard</option>
+                            <option >Superior</option>
+                            <option >Deluxe</option>
+                            <option >Suite</option>
+                        </select> <br /> <br />
+                        
+                        <label for="Btype">4. Bed Type: </label> <br />
+                        <select name="Btype" id="Btype">
+                            <option >Single</option>
+                            <option >Double</option>
+                            <option >Queen</option>
+                            <option >King</option>
+                        </select> <br /> <br />
+                        
+                        <label for="Bfast">5.Breakfast: </label> <br />
+                        <input type="radio" id="Bfast" name="Bfast" value="With Breakfast" /> With Breakfast
+                        <input type="radio" id="Bfast1" name="Bfast" value="Without Breakfast" /> Without Breakfast <br /> <br />
+                    </fieldset>
+                </div>
+                
+                <div>
+                    <fieldset>
+                        <legend>Payment</legend>
+                        <label for="Cdate">1.Check in date</label> <br />
+                        <input type="text" id="Cdate" name="Cdate" size="30" /> <br /> <br />
+                        
+                        <label for="CoutDate">2.Check out date</label> <br />
+                        <input type="text" id="CoutDate" name="CoutDate" size="30" /> <br /> <br />
+                        
+                        <label for="paymentMethod">3.Payment Method: </label> <br />
+                        <select name="paymentMethod" id="paymentMethod">
+                            <option >Credit Card</option>
+                            <option >Debit Card</option>
+                            <option >CASH</option>
+                            <option >Bank Transfer</option>
+                        </select> <br /> <br />
+                    </fieldset>
+                </div> <br />
+                
+                <input type="submit" value="Submit" />
+            </form>
+        </div>
+            </body>
+            </html>
